@@ -14,7 +14,7 @@ These notes are written in **Markdown** and are optimized for [Obsidian](https:/
 
 1.  **Clone the repo:**
     ```bash
-    git clone [https://github.com/LuaGR/aws-saa-c03-notes.git](https://github.com/LuaGR/aws-saa-c03-notes.git)
+    git clone https://github.com/LuaGR/aws-saa-c03-notes.git
     ```
 2.  **Open with Obsidian:**
     * Download and install Obsidian.
